@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meridianmarkaz.github.io/sitemap.xml
